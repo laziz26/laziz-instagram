@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 800px;
+    margin:  0 auto;
+    background-color: #fbf6f6;
+    padding-left: 90px; 
+}
+select {
+    border-radius: 10px;
+    padding: 20px;
+    width: 180px;
+}
+input {
+    border-radius: 10px;
+    padding: 20px;
+    width: 540px;
+}
+label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.image {
+    width: 120px;
+    height: 80px;
+}
+.form-btn {
+    display: block;
+    width: 540px;
+    padding: 10px 0;
+    margin: 5px 0;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 50px;
+}
+.form-btn2 {
+    display: block;
+    width: 540px;
+    padding: 10px 0;
+    background-color: white;
+    border-radius: 50px;
+}
+.text {
+    width: 550px;
+    margin: 20px 0; 
+
+}
+.mark {   
+    border: 2px solid;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+
+}
